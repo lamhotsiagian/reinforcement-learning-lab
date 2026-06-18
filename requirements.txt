@@ -1,0 +1,5 @@
+# rl_interview_lab — pinned, CPU-only, reproducible.
+# Install with:  pip install -r requirements.txt
+numpy>=1.24,<2.0        # torch 2.2.x is built against the NumPy 1.x ABI
+gymnasium>=0.29,<2.0    # the maintained successor to OpenAI Gym
+torch>=2.2,<2.3         # CPU build is sufficient for every example in this book
